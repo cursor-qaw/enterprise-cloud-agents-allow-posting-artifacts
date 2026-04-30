@@ -25,7 +25,11 @@ export default function App() {
     <main className="app">
       <h1>To-do</h1>
 
-      <button type="button" onClick={logWeatherQuestion}>
+      <button
+        type="button"
+        className="test-button"
+        onClick={logWeatherQuestion}
+      >
         Test weather question
       </button>
 
