@@ -17,6 +17,10 @@ export default function App() {
     setItems((prev) => prev.filter((item) => item.id !== id))
   }
 
+  function logWeatherQuestion() {
+    console.log("What's the weather?")
+  }
+
   return (
     <main className="app">
       <h1>To-do</h1>
@@ -46,6 +50,12 @@ export default function App() {
           ))}
         </ul>
       )}
+
+      <section className="test-actions" aria-label="Test actions">
+        <button type="button" onClick={logWeatherQuestion}>
+          Test Weather
+        </button>
+      </section>
     </main>
   )
 }
