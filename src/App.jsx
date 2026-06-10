@@ -5,6 +5,10 @@ export default function App() {
   const [items, setItems] = useState([])
   const [draft, setDraft] = useState('')
 
+  function logWeatherQuestion() {
+    console.log("What's the weather?")
+  }
+
   function addItem(e) {
     e.preventDefault()
     const text = draft.trim()
@@ -46,6 +50,10 @@ export default function App() {
           ))}
         </ul>
       )}
+
+      <button className="test-button" type="button" onClick={logWeatherQuestion}>
+        Test weather
+      </button>
     </main>
   )
 }
