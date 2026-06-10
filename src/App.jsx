@@ -36,7 +36,7 @@ export default function App() {
         <button type="submit">Add</button>
       </form>
 
-      <button type="button" onClick={handleWeatherTest}>
+      <button type="button" className="weather-test" onClick={handleWeatherTest}>
         Test Weather
       </button>
 
